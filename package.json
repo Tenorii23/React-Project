@@ -1,0 +1,42 @@
+{
+  "name": "pp2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~55.0.6",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "8.6.0",
+    "@react-native-picker/picker": "^2.11.4",
+    "@react-navigation/bottom-tabs": "^7.15.5",
+    "@react-navigation/native": "^7.1.33",
+    "@react-navigation/native-stack": "^7.14.5",
+    "@react-navigation/stack": "^7.8.4",
+    "date-fns": "^4.1.0",
+    "expo": "~55.0.2",
+    "expo-calendar": "~55.0.10",
+    "expo-document-picker": "~55.0.8",
+    "expo-file-system": "~55.0.10",
+    "expo-image-picker": "~55.0.11",
+    "expo-linear-gradient": "~55.0.8",
+    "expo-notifications": "~55.0.11",
+    "expo-sharing": "~55.0.11",
+    "expo-status-bar": "~55.0.4",
+    "lodash": "^4.17.23",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-gifted-charts": "^1.4.75",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3",
+    "react-native-web": "^0.21.0",
+    "victory-native": "^41.20.2"
+  },
+  "private": true
+}
